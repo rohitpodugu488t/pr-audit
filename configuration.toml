@@ -1,0 +1,16 @@
+[config]
+model = "openai/responses/subq-savant-1.4"
+fallback_models = ["openai/responses/subq-savant-1.4"]
+temperature = 1
+max_model_tokens = 2000000
+custom_model_max_tokens = 2000000
+publish_output = false
+verbosity_level = 2
+
+[openai]
+key = "YOUR_SUBQ_API_KEY"
+api_base = "https://api.subq.ai/v1"
+
+[github]
+user_token = "YOUR_GITHUB_PAT"
+deployment_type = "user"
